@@ -117,3 +117,11 @@ D, [2020-04-26T16:20:07.077894 #4] DEBUG -- :    (1.5ms)  SELECT "schema_migrati
 .
 .
 ```
+
+### Update Heroku
+
+```
+$ heroku update
+heroku: Updating CLI...
+heroku: Updating CLI from 7.35.0 to 7.39.5...
+```
